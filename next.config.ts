@@ -1,7 +1,12 @@
-import type { NextConfig } from "next";
+const withPWA = require('next-pwa')({
+  dest: 'public', // جایی که service worker تولید می‌شه
+  register: true, // ثبت خودکار service worker
+  skipWaiting: true, // استفاده از جدیدترین نسخه service worker
+});
 
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
 };
 
-export default nextConfig;
+module.exports = withPWA(nextConfig);
