@@ -1,8 +1,8 @@
 {
-    "name": "فروشگاه من",
-    "short_name": "فروشگاه",
-    "description": "فروشگاه آنلاین دیجی‌کالا",
-    "start_url": "/",
+    "name": "سبد خرید",
+    "short_name": "سبد",
+    "description": "سبد خرید فروشگاه آنلاین",
+    "start_url": "/cart",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#000000",
